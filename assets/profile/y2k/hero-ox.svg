@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="306" viewBox="0 0 744 306" role="img" aria-labelledby="title desc">
+<title id="title">Kaki Harshita</title><desc id="desc">Developer portfolio. Backend development and applied AI. Chrome typography and a holographic orbital graphic.</desc>
+<defs>
+ <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#080912"/><stop offset=".55" stop-color="#0c0e1c"/><stop offset="1" stop-color="#14152b"/></linearGradient>
+ <radialGradient id="haze"><stop stop-color="#524383" stop-opacity=".58"/><stop offset="1" stop-color="#19182f" stop-opacity="0"/></radialGradient>
+ <radialGradient id="blueHaze"><stop stop-color="#4387b8" stop-opacity=".25"/><stop offset="1" stop-color="#243353" stop-opacity="0"/></radialGradient>
+ <linearGradient id="chrome" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f6f8ff"/><stop offset=".19" stop-color="#b8c2d8"/><stop offset=".43" stop-color="#6c7495"/><stop offset=".48" stop-color="#20243d"/><stop offset=".53" stop-color="#e6eaff"/><stop offset=".78" stop-color="#8a96bd"/><stop offset="1" stop-color="#f1f3ff"/></linearGradient>
+ <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#3b4768"/><stop offset=".16" stop-color="#f1f5ff"/><stop offset=".29" stop-color="#7076b2"/><stop offset=".41" stop-color="#a08bd7"/><stop offset=".50" stop-color="#303352"/><stop offset=".62" stop-color="#8ec6d4"/><stop offset=".74" stop-color="#f5d5de"/><stop offset=".87" stop-color="#867dc3"/><stop offset="1" stop-color="#313b59"/></linearGradient>
+ <linearGradient id="glint"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#eff7ff" stop-opacity=".68"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d6c5ff" stop-opacity=".14"/><stop offset=".45" stop-color="#a7b2de" stop-opacity=".045"/><stop offset="1" stop-color="#7397bd" stop-opacity=".11"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" fill="none" stroke="#a09bcf" opacity=".13" stroke-width=".65"/></pattern>
+ <pattern id="ticks" width="9" height="7" patternUnits="userSpaceOnUse"><path d="M1 0v7" stroke="#9b9ac9" opacity=".5"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="742" height="304" rx="19"/></clipPath>
+ <clipPath id="name"><path d="M35.97 127V75.25H48.12V93.87L64.81 75.25H76.24L77.37 77.65L60.43 96.55L79.29 124.6L78.17 127H66.99L52.6 105.35L48.12 110.07V127ZM83.68 124.74 98.62 75.25H116.9L131.83 124.74L130.35 127H120.16L117.38 117.27H98.13L95.35 127H85.17ZM101.37 106.3H114.15L108.27 86.22H107.25ZM140.12 127V75.25H152.27V93.87L168.96 75.25H180.39L181.52 77.65L164.58 96.55L183.44 124.6L182.32 127H171.14L156.75 105.35L152.27 110.07V127ZM192.5 127V75.25H204.65V127Z"/><path d="M35.97 192V140.25H48.12V160.05H65.16V140.25H77.31V192H65.16V171.02H48.12V192ZM85.55 189.74 100.49 140.25H118.77L133.7 189.74L132.22 192H122.04L119.26 182.27H100L97.22 192H87.04ZM103.24 171.3H116.02L110.14 151.22H109.12ZM142 192V140.25H167.36Q180.33 140.25 180.33 153.22V161.86Q180.33 171.09 173.76 173.74L181.83 189.52L180.43 192H169.97L161.17 174.77H154.15V192ZM154.15 163.8H166.79Q168.18 163.8 168.18 162.4V152.61Q168.18 151.22 166.79 151.22H154.15ZM189.5 187.75V181.03H212.79Q214.18 181.03 214.18 179.64V174.41Q214.18 172.93 212.9 172.7L198.72 169.79Q189.5 168.01 189.5 157.46V153.22Q189.5 140.25 202.47 140.25H219.32L224.83 144.5V151.22H203.04Q201.65 151.22 201.65 152.61V157.45Q201.65 158.87 202.93 159.16L217.11 161.93Q226.33 163.84 226.33 174.33V179.03Q226.33 192 213.36 192H195.02ZM237 192V140.25H249.15V160.05H266.18V140.25H278.33V192H266.18V171.02H249.15V192ZM291.25 192V140.25H303.4V192ZM312.15 151.22V140.25H354.9V151.22H339.6V192H327.45V151.22ZM359 189.74 373.94 140.25H392.22L407.15 189.74L405.67 192H395.49L392.71 182.27H373.45L370.67 192H360.49ZM376.69 171.3H389.47L383.59 151.22H382.57Z"/></clipPath>
+ <path id="star" d="M0-10C.9-3.2 3.2-.9 10 0 3.2.9.9 3.2 0 10-.9 3.2-3.2.9-10 0-3.2-.9-.9-3.2 0-10Z"/>
+</defs>
+<style>
+.mono{font:500 10px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:1.55px;fill:#aeb7d2}
+.body{font:500 15px system-ui,sans-serif;fill:#dce1ef}
+.sweep{opacity:0}
+@media(prefers-reduced-motion:no-preference){.sweep{animation:pass 3s ease-in-out .18s 1 both}.flare{animation:bloom 2.65s ease-in-out 1 both}}
+@keyframes pass{0%{transform:translateX(-173px);opacity:0}26%{opacity:.53}76%{opacity:.32}100%{transform:translateX(435px);opacity:0}}
+@keyframes bloom{0%,100%{opacity:.64}44%{opacity:1}}
+</style>
+<g clip-path="url(#frame)">
+ <rect width="744" height="306" fill="url(#base)"/>
+ <ellipse cx="589" cy="123" rx="261" ry="215" fill="url(#haze)"/>
+ <ellipse cx="677" cy="264" rx="155" ry="148" fill="url(#blueHaze)"/>
+ <path d="M383 1h361v305H383z" fill="url(#grid)" opacity=".61"/>
+ <path d="M25 48h694M25 257h694" stroke="#b6b7e0" stroke-opacity=".21"/>
+ <text class="mono" x="29" y="32" fill="#e1e6fb">DEVELOPER PORTFOLIO</text>
+ <rect x="604" y="18" width="115" height="22" rx="11" fill="url(#glass)" stroke="#b6b7e0" stroke-opacity=".22"/>
+ <circle cx="616" cy="29" r="2.4" fill="#acb9f3"/><text class="mono" x="625" y="32" style="font-size:9px">PROFILE / 01</text>
+ <g fill="url(#chrome)" stroke="#e2e8fb" stroke-width=".58" paint-order="stroke fill"><path d="M35.97 127V75.25H48.12V93.87L64.81 75.25H76.24L77.37 77.65L60.43 96.55L79.29 124.6L78.17 127H66.99L52.6 105.35L48.12 110.07V127ZM83.68 124.74 98.62 75.25H116.9L131.83 124.74L130.35 127H120.16L117.38 117.27H98.13L95.35 127H85.17ZM101.37 106.3H114.15L108.27 86.22H107.25ZM140.12 127V75.25H152.27V93.87L168.96 75.25H180.39L181.52 77.65L164.58 96.55L183.44 124.6L182.32 127H171.14L156.75 105.35L152.27 110.07V127ZM192.5 127V75.25H204.65V127Z"/><path d="M35.97 192V140.25H48.12V160.05H65.16V140.25H77.31V192H65.16V171.02H48.12V192ZM85.55 189.74 100.49 140.25H118.77L133.7 189.74L132.22 192H122.04L119.26 182.27H100L97.22 192H87.04ZM103.24 171.3H116.02L110.14 151.22H109.12ZM142 192V140.25H167.36Q180.33 140.25 180.33 153.22V161.86Q180.33 171.09 173.76 173.74L181.83 189.52L180.43 192H169.97L161.17 174.77H154.15V192ZM154.15 163.8H166.79Q168.18 163.8 168.18 162.4V152.61Q168.18 151.22 166.79 151.22H154.15ZM189.5 187.75V181.03H212.79Q214.18 181.03 214.18 179.64V174.41Q214.18 172.93 212.9 172.7L198.72 169.79Q189.5 168.01 189.5 157.46V153.22Q189.5 140.25 202.47 140.25H219.32L224.83 144.5V151.22H203.04Q201.65 151.22 201.65 152.61V157.45Q201.65 158.87 202.93 159.16L217.11 161.93Q226.33 163.84 226.33 174.33V179.03Q226.33 192 213.36 192H195.02ZM237 192V140.25H249.15V160.05H266.18V140.25H278.33V192H266.18V171.02H249.15V192ZM291.25 192V140.25H303.4V192ZM312.15 151.22V140.25H354.9V151.22H339.6V192H327.45V151.22ZM359 189.74 373.94 140.25H392.22L407.15 189.74L405.67 192H395.49L392.71 182.27H373.45L370.67 192H360.49ZM376.69 171.3H389.47L383.59 151.22H382.57Z"/></g>
+ <g clip-path="url(#name)"><path class="sweep" d="M24 61h66l-69 145h-66Z" fill="url(#glint)"/></g>
+ <text class="body" x="33" y="226">Backend development &amp; applied AI</text>
+ <g transform="translate(579 149)">
+  <circle r="73" fill="url(#glass)" stroke="#a7afd7" stroke-opacity=".4" stroke-width=".8"/>
+  <g fill="none" stroke="#aaa7d2" stroke-opacity=".31" stroke-width=".62">
+   <ellipse rx="53" ry="73"/><ellipse rx="29" ry="73"/><path d="M0-73v146M-73 0H73"/><ellipse rx="72.4" ry="22"/><ellipse rx="65.5" ry="44.5"/><circle r="87" stroke-dasharray="1 5" opacity=".7"/>
+  </g>
+  <g transform="rotate(-29)">
+   <ellipse rx="114" ry="32" fill="none" stroke="#0a0c19" stroke-width="12" opacity=".78"/>
+   <ellipse rx="114" ry="32" fill="none" stroke="url(#foil)" stroke-width="8"/>
+   <ellipse rx="117.5" ry="35.5" fill="none" stroke="#e8edff" stroke-opacity=".52" stroke-width=".72"/>
+   <ellipse rx="110.7" ry="28.6" fill="none" stroke="#c1c7ff" stroke-opacity=".68" stroke-width=".7"/>
+  </g>
+  <circle cx="-83" cy="38" r="7" fill="url(#glass)" stroke="url(#foil)" stroke-width="1.75"/>
+  <circle cx="87" cy="47" r="4.3" fill="url(#glass)" stroke="#b0a0d2" stroke-width=".8"/>
+  <use class="flare" href="#star" transform="translate(52 -64) scale(1.42)" fill="#eef3ff"/>
+  <use href="#star" transform="translate(-73 -51) scale(.61)" fill="#b4acd7" opacity=".8"/>
+  <use href="#star" transform="translate(92 34) scale(.48)" fill="#f1d6f9" opacity=".7"/>
+ </g>
+ <text class="mono" x="29" y="280">COMPUTER SCIENCE / AI &amp; ML</text>
+ <rect x="600" y="272" width="115" height="7" fill="url(#ticks)"/>
+</g>
+<rect x="1" y="1" width="742" height="304" rx="19" fill="none" stroke="#484965"/>
+</svg>

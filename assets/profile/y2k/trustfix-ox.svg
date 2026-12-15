@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="164" viewBox="0 0 244 164" role="img" aria-labelledby="title desc">
+<title id="title">TrustFix</title><desc id="desc">A marketplace for booking local services in Mysore.</desc>
+<defs>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#23243a"/><stop offset=".47" stop-color="#151724"/><stop offset="1" stop-color="#10121d"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#a9d6d3" stop-opacity=".65"/><stop offset=".48" stop-color="#545574"/><stop offset="1" stop-color="#343a55"/></linearGradient>
+ <radialGradient id="tint"><stop stop-color="#a9d6d3" stop-opacity=".16"/><stop offset="1" stop-color="#a9d6d3" stop-opacity="0"/></radialGradient>
+ <pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 13V0h13" fill="none" stroke="#a9d6d3" stroke-width=".5" opacity=".15"/></pattern>
+ <clipPath id="frame"><rect x=".5" y=".5" width="243" height="163" rx="13"/></clipPath>
+</defs>
+<style>.label{font:600 9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:1.02px;fill:#a9d6d3}.name{font:700 29px system-ui,sans-serif;letter-spacing:-.85px;fill:#f5f6ff}.copy{font:500 12.5px system-ui,sans-serif;fill:#c1c7dc}.stack{font:600 8.9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:.18px;fill:#a9d6d3}</style>
+<g clip-path="url(#frame)">
+ <rect width="244" height="164" fill="url(#glass)"/>
+ <ellipse cx="213" cy="35" rx="85" ry="76" fill="url(#tint)"/>
+ <path d="M157 0h87v98h-87z" fill="url(#mesh)" opacity=".66"/>
+ <path d="M14 35h141M14 128h215" stroke="#a8adcb" stroke-opacity=".28"/>
+ <text class="label" x="15" y="24">03 / FULL-STACK</text>
+ <circle cx="227" cy="20" r="2.3" fill="#a9d6d3"/>
+ <g stroke="#a9d6d3" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"><g fill="none"><path d="M175 50l24-15 23 15-23 15zM175 56l24 15 23-15m-34-13 23 14m-11-22 22 14m-36 8 24-15m-12 22 24-15"/><circle cx="199" cy="49" r="2" fill="#daf8f3"/></g></g>
+ <path fill="#f5f6ff" d="M15.7 58.23V53.99H32.23V58.23H26.31V74H21.61V58.23ZM34.82 74V60.66Q35.92 58.62 39.05 58.62H42.25L44.16 60.04V62.53H40.35Q39.58 62.53 39.33 62.9V74ZM46.83 69.2V58.62H51.34V69.49Q51.34 70.08 51.94 70.08H55.7V58.62H60.2V74H51.63Q46.83 74 46.83 69.2ZM63.72 72.58V70.08H70.4Q71.07 70.08 71.07 69.26Q71.07 68.41 70.48 68.3L67.45 67.79Q63.72 67.16 63.72 63.42Q63.72 58.62 68.53 58.62H72.92L74.83 60.04V62.53H68.85Q68.18 62.53 68.18 63.36Q68.18 64.33 68.81 64.42L71.83 64.92Q75.53 65.53 75.53 69.2Q75.53 74 70.72 74H65.64ZM78.9 69.2V53.99H83.41V58.62H88.24V62.53H83.41V69.49Q83.41 70.08 84.01 70.08H88.53V72.58L86.62 74H83.71Q78.9 74 78.9 69.2ZM91.9 74V53.99H105.78V58.23H96.6V62.52H104.91V66.76H96.6V74ZM108.59 56.18V51.93H113.23V56.18ZM108.66 74V58.62H113.17V74ZM115.99 73.26 120.9 66.24 116.12 59.35 116.47 58.62H120.63L123.41 62.85L126.2 58.62H130.36L130.71 59.35L125.93 66.24L130.84 73.26L130.49 74H126.33L123.41 69.66L120.5 74H116.34Z"/>
+ <text class="copy" x="15" y="96"><tspan>A marketplace for booking</tspan><tspan x="15" dy="17">local services in Mysore.</tspan></text>
+ <text class="stack" x="15" y="148">PYTHON / FLASK / MYSQL</text>
+ <path d="M217 149l8-8m-6 0h6v6" stroke="#a9d6d3" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x=".5" y=".5" width="243" height="163" rx="13" fill="none" stroke="url(#edge)"/>
+</svg>

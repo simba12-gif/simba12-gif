@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="164" viewBox="0 0 244 164" role="img" aria-labelledby="title desc">
+<title id="title">Auralis</title><desc id="desc">AI sales coach and InnovaHack finalist project.</desc>
+<defs>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#23243a"/><stop offset=".47" stop-color="#151724"/><stop offset="1" stop-color="#10121d"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c3a8ed" stop-opacity=".65"/><stop offset=".48" stop-color="#545574"/><stop offset="1" stop-color="#343a55"/></linearGradient>
+ <radialGradient id="tint"><stop stop-color="#c3a8ed" stop-opacity=".16"/><stop offset="1" stop-color="#c3a8ed" stop-opacity="0"/></radialGradient>
+ <pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 13V0h13" fill="none" stroke="#c3a8ed" stroke-width=".5" opacity=".15"/></pattern>
+ <clipPath id="frame"><rect x=".5" y=".5" width="243" height="163" rx="13"/></clipPath>
+</defs>
+<style>.label{font:600 9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:1.02px;fill:#c3a8ed}.name{font:700 29px system-ui,sans-serif;letter-spacing:-.85px;fill:#f5f6ff}.copy{font:500 12.5px system-ui,sans-serif;fill:#c1c7dc}.stack{font:600 8.9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:.18px;fill:#c3a8ed}</style>
+<g clip-path="url(#frame)">
+ <rect width="244" height="164" fill="url(#glass)"/>
+ <ellipse cx="213" cy="35" rx="85" ry="76" fill="url(#tint)"/>
+ <path d="M157 0h87v98h-87z" fill="url(#mesh)" opacity=".66"/>
+ <path d="M14 35h141M14 128h215" stroke="#a8adcb" stroke-opacity=".28"/>
+ <text class="label" x="15" y="24">02 / APPLIED AI</text>
+ <circle cx="227" cy="20" r="2.3" fill="#c3a8ed"/>
+ <g stroke="#c3a8ed" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"><g fill="none"><circle cx="201" cy="51" r="26" opacity=".3"/><circle cx="201" cy="51" r="19" opacity=".45"/><path d="M172 51h9l5-8 5 16 6-26 5 36 5-25 5 13 5-6h12"/><circle cx="229" cy="51" r="2" fill="#eadfff"/></g></g>
+ <path fill="#f5f6ff" d="M15.5 73.12 21.28 53.99H28.35L34.12 73.12L33.55 74H29.61L28.54 70.24H21.09L20.02 74H16.08ZM22.34 66H27.28L25.01 58.23H24.62ZM36.54 69.2V58.62H41.04V69.49Q41.04 70.08 41.64 70.08H45.4V58.62H49.91V74H41.34Q36.54 74 36.54 69.2ZM53.82 74V60.66Q54.91 58.62 58.04 58.62H61.24L63.16 60.04V62.53H59.34Q58.57 62.53 58.33 62.9V74ZM69.94 74Q65.13 74 65.13 69.32Q65.13 64.64 69.94 64.64H73.53V63.13Q73.53 62.53 72.94 62.53H66.81V60.04L68.72 58.62H73.24Q78.04 58.62 78.04 63.42V74ZM69.64 69.49Q69.64 70.08 70.23 70.08H73.53V68.06H70.23Q69.64 68.06 69.64 68.65ZM81.83 68V52.54H86.34V68.45Q86.34 70.21 88.15 70.41V74.31Q81.83 74.31 81.83 68ZM91.31 56.18V51.93H95.95V56.18ZM91.37 74V58.62H95.88V74ZM99.42 72.58V70.08H106.1Q106.77 70.08 106.77 69.26Q106.77 68.41 106.18 68.3L103.15 67.79Q99.42 67.16 99.42 63.42Q99.42 58.62 104.23 58.62H108.62L110.53 60.04V62.53H104.55Q103.88 62.53 103.88 63.36Q103.88 64.33 104.51 64.42L107.53 64.92Q111.23 65.53 111.23 69.2Q111.23 74 106.42 74H101.34Z"/>
+ <text class="copy" x="15" y="96"><tspan>AI sales coach and</tspan><tspan x="15" dy="17">InnovaHack finalist project.</tspan></text>
+ <text class="stack" x="15" y="148">PYTHON / FASTAPI / RAG</text>
+ <path d="M217 149l8-8m-6 0h6v6" stroke="#c3a8ed" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x=".5" y=".5" width="243" height="163" rx="13" fill="none" stroke="url(#edge)"/>
+</svg>

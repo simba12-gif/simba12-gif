@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="164" viewBox="0 0 244 164" role="img" aria-labelledby="title desc">
+<title id="title">DBLens</title><desc id="desc">SQL schemas into interactive entity-relationship diagrams.</desc>
+<defs>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#23243a"/><stop offset=".47" stop-color="#151724"/><stop offset="1" stop-color="#10121d"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#a4bcf4" stop-opacity=".65"/><stop offset=".48" stop-color="#545574"/><stop offset="1" stop-color="#343a55"/></linearGradient>
+ <radialGradient id="tint"><stop stop-color="#a4bcf4" stop-opacity=".16"/><stop offset="1" stop-color="#a4bcf4" stop-opacity="0"/></radialGradient>
+ <pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 13V0h13" fill="none" stroke="#a4bcf4" stroke-width=".5" opacity=".15"/></pattern>
+ <clipPath id="frame"><rect x=".5" y=".5" width="243" height="163" rx="13"/></clipPath>
+</defs>
+<style>.label{font:600 9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:1.02px;fill:#a4bcf4}.name{font:700 29px system-ui,sans-serif;letter-spacing:-.85px;fill:#f5f6ff}.copy{font:500 12.5px system-ui,sans-serif;fill:#c1c7dc}.stack{font:600 8.9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:.18px;fill:#a4bcf4}</style>
+<g clip-path="url(#frame)">
+ <rect width="244" height="164" fill="url(#glass)"/>
+ <ellipse cx="213" cy="35" rx="85" ry="76" fill="url(#tint)"/>
+ <path d="M157 0h87v98h-87z" fill="url(#mesh)" opacity=".66"/>
+ <path d="M14 35h141M14 128h215" stroke="#a8adcb" stroke-opacity=".28"/>
+ <text class="label" x="15" y="24">01 / DATABASE TOOLS</text>
+ <circle cx="227" cy="20" r="2.3" fill="#a4bcf4"/>
+ <g stroke="#a4bcf4" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"><g fill="none"><rect x="173" y="31" width="24" height="14" rx="3"/><rect x="202" y="57" width="24" height="14" rx="3"/><path d="M197 38h13v19m-32-21h8m-8 4h12m16 23h14m-14 4h7"/><circle cx="210" cy="38" r="2" fill="#dce5ff"/></g></g>
+ <path fill="#f5f6ff" d="M17.31 74V53.99H24.84Q33.29 53.99 33.29 62.45V65.54Q33.29 74 24.84 74ZM22.01 69.76H25.11Q28.59 69.76 28.59 66.25V61.74Q28.59 58.23 25.11 58.23H22.01ZM37.32 74V53.99H46.84Q51.85 53.99 51.85 59.01V60.65Q51.85 61.64 51.27 62.34L50.26 63.55L51.48 64.57Q52.43 65.35 52.43 66.89V68.98Q52.43 74 47.42 74ZM42.02 69.76H47.2Q47.73 69.76 47.73 69.22V66.42Q47.73 65.89 47.2 65.89H42.02ZM42.02 61.65H46.62Q47.15 61.65 47.15 61.11V58.77Q47.15 58.23 46.62 58.23H42.02ZM56.28 74V53.99H60.98V69.76H69.3V74ZM71.77 69.2V63.42Q71.77 58.62 76.57 58.62H80.34Q85.14 58.62 85.14 63.42V67.96H76.28V69.49Q76.28 70.08 76.88 70.08H84.56V72.58L82.65 74H76.57Q71.77 74 71.77 69.2ZM76.28 64.54H80.64V63.13Q80.64 62.53 80.04 62.53H76.88Q76.28 62.53 76.28 63.13ZM88.94 74V58.62H97.51Q102.31 58.62 102.31 63.42V74H97.81V63.13Q97.81 62.53 97.21 62.53H93.45V74ZM105.72 72.58V70.08H112.39Q113.06 70.08 113.06 69.26Q113.06 68.41 112.47 68.3L109.45 67.79Q105.72 67.16 105.72 63.42Q105.72 58.62 110.52 58.62H114.91L116.82 60.04V62.53H110.84Q110.17 62.53 110.17 63.36Q110.17 64.33 110.8 64.42L113.82 64.92Q117.52 65.53 117.52 69.2Q117.52 74 112.71 74H107.63Z"/>
+ <text class="copy" x="15" y="96"><tspan>SQL schemas into interactive</tspan><tspan x="15" dy="17">entity-relationship diagrams.</tspan></text>
+ <text class="stack" x="15" y="148">TYPESCRIPT / POSTGRESQL</text>
+ <path d="M217 149l8-8m-6 0h6v6" stroke="#a4bcf4" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x=".5" y=".5" width="243" height="163" rx="13" fill="none" stroke="url(#edge)"/>
+</svg>
