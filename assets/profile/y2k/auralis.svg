@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="164" viewBox="0 0 244 164" role="img" aria-labelledby="title desc">
+<title id="title">Auralis</title><desc id="desc">AI sales coach and InnovaHack finalist project.</desc>
+<defs>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#23243a"/><stop offset=".47" stop-color="#151724"/><stop offset="1" stop-color="#10121d"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c3a8ed" stop-opacity=".65"/><stop offset=".48" stop-color="#545574"/><stop offset="1" stop-color="#343a55"/></linearGradient>
+ <radialGradient id="tint"><stop stop-color="#c3a8ed" stop-opacity=".16"/><stop offset="1" stop-color="#c3a8ed" stop-opacity="0"/></radialGradient>
+ <pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 13V0h13" fill="none" stroke="#c3a8ed" stroke-width=".5" opacity=".15"/></pattern>
+ <clipPath id="frame"><rect x=".5" y=".5" width="243" height="163" rx="13"/></clipPath>
+</defs>
+<style>.label{font:600 9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:1.02px;fill:#c3a8ed}.name{font:700 29px system-ui,sans-serif;letter-spacing:-.85px;fill:#f5f6ff}.copy{font:500 12.5px system-ui,sans-serif;fill:#c1c7dc}.stack{font:600 8.9px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:.18px;fill:#c3a8ed}</style>
+<g clip-path="url(#frame)">
+ <rect width="244" height="164" fill="url(#glass)"/>
+ <ellipse cx="213" cy="35" rx="85" ry="76" fill="url(#tint)"/>
+ <path d="M157 0h87v98h-87z" fill="url(#mesh)" opacity=".66"/>
+ <path d="M14 35h141M14 128h215" stroke="#a8adcb" stroke-opacity=".28"/>
+ <text class="label" x="15" y="24">02 / APPLIED AI</text>
+ <circle cx="227" cy="20" r="2.3" fill="#c3a8ed"/>
+ <g stroke="#c3a8ed" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"><g fill="none"><circle cx="201" cy="51" r="26" opacity=".3"/><circle cx="201" cy="51" r="19" opacity=".45"/><path d="M172 51h9l5-8 5 16 6-26 5 36 5-25 5 13 5-6h12"/><circle cx="229" cy="51" r="2" fill="#eadfff"/></g></g>
+ <text class="name" x="14" y="74">Auralis</text>
+ <text class="copy" x="15" y="96"><tspan>AI sales coach and</tspan><tspan x="15" dy="17">InnovaHack finalist project.</tspan></text>
+ <text class="stack" x="15" y="148">PYTHON / FASTAPI / RAG</text>
+ <path d="M217 149l8-8m-6 0h6v6" stroke="#c3a8ed" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x=".5" y=".5" width="243" height="163" rx="13" fill="none" stroke="url(#edge)"/>
+</svg>

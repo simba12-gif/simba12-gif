@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="306" viewBox="0 0 744 306" role="img" aria-labelledby="title desc">
+<title id="title">Kaki Harshita</title><desc id="desc">Developer portfolio. Backend development and applied AI. Chrome typography and a holographic orbital graphic.</desc>
+<defs>
+ <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#080912"/><stop offset=".55" stop-color="#0c0e1c"/><stop offset="1" stop-color="#14152b"/></linearGradient>
+ <radialGradient id="haze"><stop stop-color="#524383" stop-opacity=".58"/><stop offset="1" stop-color="#19182f" stop-opacity="0"/></radialGradient>
+ <radialGradient id="blueHaze"><stop stop-color="#4387b8" stop-opacity=".25"/><stop offset="1" stop-color="#243353" stop-opacity="0"/></radialGradient>
+ <linearGradient id="chrome" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f6f8ff"/><stop offset=".19" stop-color="#b8c2d8"/><stop offset=".43" stop-color="#6c7495"/><stop offset=".48" stop-color="#20243d"/><stop offset=".53" stop-color="#e6eaff"/><stop offset=".78" stop-color="#8a96bd"/><stop offset="1" stop-color="#f1f3ff"/></linearGradient>
+ <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#3b4768"/><stop offset=".16" stop-color="#f1f5ff"/><stop offset=".29" stop-color="#7076b2"/><stop offset=".41" stop-color="#a08bd7"/><stop offset=".50" stop-color="#303352"/><stop offset=".62" stop-color="#8ec6d4"/><stop offset=".74" stop-color="#f5d5de"/><stop offset=".87" stop-color="#867dc3"/><stop offset="1" stop-color="#313b59"/></linearGradient>
+ <linearGradient id="glint"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#eff7ff" stop-opacity=".68"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d6c5ff" stop-opacity=".14"/><stop offset=".45" stop-color="#a7b2de" stop-opacity=".045"/><stop offset="1" stop-color="#7397bd" stop-opacity=".11"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" fill="none" stroke="#a09bcf" opacity=".13" stroke-width=".65"/></pattern>
+ <pattern id="ticks" width="9" height="7" patternUnits="userSpaceOnUse"><path d="M1 0v7" stroke="#9b9ac9" opacity=".5"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="742" height="304" rx="19"/></clipPath>
+ <clipPath id="name"><text class="display" x="29" y="127">KAKI</text><text class="display" x="29" y="192">HARSHITA</text></clipPath>
+ <path id="star" d="M0-10C.9-3.2 3.2-.9 10 0 3.2.9.9 3.2 0 10-.9 3.2-3.2.9-10 0-3.2-.9-.9-3.2 0-10Z"/>
+</defs>
+<style>
+.display{font:900 72px 'Arial Black',Arial,sans-serif;letter-spacing:-3px}
+.mono{font:500 10px ui-monospace, SFMono-Regular, Consolas, monospace;letter-spacing:1.55px;fill:#aeb7d2}
+.body{font:500 15px system-ui,sans-serif;fill:#dce1ef}
+.sweep{opacity:0}
+@media(prefers-reduced-motion:no-preference){.sweep{animation:pass 3s ease-in-out .18s 1 both}.flare{animation:bloom 2.65s ease-in-out 1 both}}
+@keyframes pass{0%{transform:translateX(-173px);opacity:0}26%{opacity:.53}76%{opacity:.32}100%{transform:translateX(435px);opacity:0}}
+@keyframes bloom{0%,100%{opacity:.64}44%{opacity:1}}
+</style>
+<g clip-path="url(#frame)">
+ <rect width="744" height="306" fill="url(#base)"/>
+ <ellipse cx="589" cy="123" rx="261" ry="215" fill="url(#haze)"/>
+ <ellipse cx="677" cy="264" rx="155" ry="148" fill="url(#blueHaze)"/>
+ <path d="M383 1h361v305H383z" fill="url(#grid)" opacity=".61"/>
+ <path d="M25 48h694M25 257h694" stroke="#b6b7e0" stroke-opacity=".21"/>
+ <text class="mono" x="29" y="32" fill="#e1e6fb">DEVELOPER PORTFOLIO</text>
+ <rect x="604" y="18" width="115" height="22" rx="11" fill="url(#glass)" stroke="#b6b7e0" stroke-opacity=".22"/>
+ <circle cx="616" cy="29" r="2.4" fill="#acb9f3"/><text class="mono" x="625" y="32" style="font-size:9px">PROFILE / 01</text>
+ <g class="display" fill="url(#chrome)" stroke="#e2e8fb" stroke-width=".58" paint-order="stroke fill">
+  <text x="29" y="127">KAKI</text><text x="29" y="192">HARSHITA</text>
+ </g>
+ <g clip-path="url(#name)"><path class="sweep" d="M24 61h66l-69 145h-66Z" fill="url(#glint)"/></g>
+ <text class="body" x="33" y="226">Backend development &amp; applied AI</text>
+ <g transform="translate(579 149)">
+  <circle r="73" fill="url(#glass)" stroke="#a7afd7" stroke-opacity=".4" stroke-width=".8"/>
+  <g fill="none" stroke="#aaa7d2" stroke-opacity=".31" stroke-width=".62">
+   <ellipse rx="53" ry="73"/><ellipse rx="29" ry="73"/><path d="M0-73v146M-73 0H73"/><ellipse rx="72.4" ry="22"/><ellipse rx="65.5" ry="44.5"/><circle r="87" stroke-dasharray="1 5" opacity=".7"/>
+  </g>
+  <g transform="rotate(-29)">
+   <ellipse rx="114" ry="32" fill="none" stroke="#0a0c19" stroke-width="12" opacity=".78"/>
+   <ellipse rx="114" ry="32" fill="none" stroke="url(#foil)" stroke-width="8"/>
+   <ellipse rx="117.5" ry="35.5" fill="none" stroke="#e8edff" stroke-opacity=".52" stroke-width=".72"/>
+   <ellipse rx="110.7" ry="28.6" fill="none" stroke="#c1c7ff" stroke-opacity=".68" stroke-width=".7"/>
+  </g>
+  <circle cx="-83" cy="38" r="7" fill="url(#glass)" stroke="url(#foil)" stroke-width="1.75"/>
+  <circle cx="87" cy="47" r="4.3" fill="url(#glass)" stroke="#b0a0d2" stroke-width=".8"/>
+  <use class="flare" href="#star" transform="translate(52 -64) scale(1.42)" fill="#eef3ff"/>
+  <use href="#star" transform="translate(-73 -51) scale(.61)" fill="#b4acd7" opacity=".8"/>
+  <use href="#star" transform="translate(92 34) scale(.48)" fill="#f1d6f9" opacity=".7"/>
+ </g>
+ <text class="mono" x="29" y="280">COMPUTER SCIENCE / AI &amp; ML</text>
+ <rect x="600" y="272" width="115" height="7" fill="url(#ticks)"/>
+</g>
+<rect x="1" y="1" width="742" height="304" rx="19" fill="none" stroke="#484965"/>
+</svg>
