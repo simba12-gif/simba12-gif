@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="145" viewBox="0 0 244 145" role="img" aria-labelledby="title desc">
+<title id="title">DBLens</title><desc id="desc">Explore SQL schemas as interactive ER diagrams.</desc>
+<style>
+svg{--bg:#f5f4fa;--line:#dcd7eb;--accent:#655684;--head:#252035;--ink:#504860;}@media(prefers-color-scheme:dark){svg{--bg:#1b1924;--line:#443950;--accent:#b6a5ce;--head:#f0ebf8;--ink:#c6bdd4;}}
+.label{font:600 9px ui-monospace,monospace;letter-spacing:1.25px;fill:var(--accent)}
+.name{font:700 25px system-ui,sans-serif;letter-spacing:-.9px;fill:var(--head)}
+.body{font:12px system-ui,sans-serif;fill:var(--ink)}
+.stack{font:600 10px system-ui,sans-serif;fill:var(--accent)}
+</style>
+<rect x=".5" y=".5" width="243" height="144" rx="13.5" fill="var(--bg)" stroke="var(--line)"/>
+<text class="label" x="17" y="26">01 / DATABASE TOOLS</text>
+<g fill="none" stroke="var(--accent)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="198" y="22" width="10" height="9" rx="2"/><rect x="216" y="36" width="10" height="9" rx="2"/><path d="M208 26h5v14h3"/></g>
+<text class="name" x="16" y="58">DBLens</text>
+<text class="body" x="17" y="80"><tspan>Explore SQL schemas as</tspan><tspan x="17" dy="16">interactive ER diagrams.</tspan></text>
+<path d="M17 112h210" stroke="var(--line)"/>
+<text class="stack" x="17" y="130">TypeScript · Express · PostgreSQL</text>
+<path d="M219 129l6-6m-5 0h5v5" stroke="var(--accent)" fill="none" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

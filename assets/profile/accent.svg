@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="18" viewBox="0 0 744 18">
+<style>
+svg{--lav:#9b83b8;--sage:#77a294;--sand:#c49872}
+@media(prefers-color-scheme:dark){svg{--lav:#a48fbe;--sage:#88af9f;--sand:#c5a182}}
+@media(prefers-reduced-motion:no-preference){.trace{animation:reveal 2.2s cubic-bezier(.22,.7,.3,1) both}.dot{animation:appear 2s ease-out both}}
+@keyframes reveal{from{stroke-dashoffset:744}to{stroke-dashoffset:0}}
+@keyframes appear{0%,38%{opacity:0}100%{opacity:1}}
+</style>
+<defs><linearGradient id="tint"><stop stop-color="var(--lav)"/><stop offset=".5" stop-color="var(--sage)"/><stop offset="1" stop-color="var(--sand)"/></linearGradient></defs>
+<path d="M25 9h694" stroke="url(#tint)" stroke-width="1" opacity=".24"/>
+<path class="trace" d="M25 9h694" stroke="url(#tint)" stroke-width="1.25" opacity=".9" stroke-dasharray="744" stroke-dashoffset="0"/>
+<circle class="dot" cx="372" cy="9" r="2.7" fill="var(--sage)"/>
+</svg>
