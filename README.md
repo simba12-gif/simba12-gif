@@ -57,7 +57,7 @@ Public snapshot · **15 Dec 2026** · [See live GitHub activity →](https://git
 ## 07 / Contribution Snake
 
 <p align="center">
-<img src="./assets/profile/y2k/contribution-snake.svg" width="744" alt="A chrome snake glides over my public GitHub contribution grid">
+<img src="./assets/profile/y2k/contribution-snake-loop.svg" loading="lazy" width="744" alt="A chrome snake glides over my public GitHub contribution grid">
 </p>
 
 ## 08 / Let’s Connect
